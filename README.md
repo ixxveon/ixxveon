@@ -20,7 +20,7 @@
   <tr>
     <td width="33%" valign="top">
       <h3>🌊 <a href="https://github.com/ixxveon/career-wave">CareerWave</a></h3>
-      <sub>AI 취업 준비 플랫폼 · 2026.05~08 · 6인 · <b>기술 리더</b></sub>
+      <sub>AI 취업 준비 플랫폼 · 2026.05~07 · 6인 · <b>기술 리더</b></sub>
       <ul>
         <li>AI 음성 면접 <b>풀스택</b> (React → Spring → FastAPI)</li>
         <li>서버 2대 중복 질문 생성 → <b>Redis 분산 락</b></li>
@@ -40,7 +40,7 @@
     </td>
     <td width="33%" valign="top">
       <h3>🗺️ <a href="https://github.com/ixxveon/languagemap-spring">MapInGo</a></h3>
-      <sub>지도 기반 AI 영어 학습 · 2026.04~07 · 6인</sub>
+      <sub>지도 기반 AI 영어 학습 · 2026.05 · 6인</sub>
       <ul>
         <li>학습 목표, 친구·신고, 랭킹</li>
         <li><b>STOMP 실시간 채팅</b> (CONNECT 토큰 검증)</li>
